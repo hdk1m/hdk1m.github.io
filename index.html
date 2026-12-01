@@ -217,7 +217,7 @@
     <p class="count" id="cnt" aria-live="polite"></p>
   </div>
   <div class="grid">
-  <details data-tech="Java|SQL · PL/SQL|JavaScript|Spring|MyBatis|REST API 설계|Oracle|ExtJS|Linux|Jenkins|SVN" class="tile" data-cat="backend design">
+  <details id="itmate" data-tech="Java|SQL · PL/SQL|JavaScript|Spring|MyBatis|REST API 설계|Oracle|ExtJS|Linux|Jenkins|SVN" class="tile" data-cat="backend design">
     <summary>
       <div class="thumb photo-sign"><img src="assets/itmate.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -250,7 +250,7 @@
     </div>
     </div>
   </details>
-  <details data-tech="Python|FastAPI|SQLAlchemy|Alembic|REST API 설계|PostgreSQL|Docker|Linux|GitLab CI|Git|생성형 AI 활용 개발" class="tile" data-cat="backend">
+  <details id="lab-server" data-tech="Python|FastAPI|SQLAlchemy|Alembic|REST API 설계|PostgreSQL|Docker|Linux|GitLab CI|Git|생성형 AI 활용 개발" class="tile" data-cat="backend">
     <summary>
       <div class="thumb"><img src="assets/lab-server.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -277,33 +277,45 @@
     </div>
     </div>
   </details>
-  <details data-tech="Python|FastAPI|SQLAlchemy|Alembic|REST API 설계|Docker|Git|LLM 애플리케이션|AI 에이전트|Tool calling|RAG|프롬프트·상태 제어 설계" class="tile" data-cat="backend ai health">
+  <details id="llm-service" data-tech="Python|FastAPI|SQLAlchemy|Alembic|REST API 설계|Docker|Git|LLM 애플리케이션|AI 에이전트|Tool calling|RAG|프롬프트·상태 제어 설계" class="tile" data-cat="backend ai health">
     <summary>
       <div class="thumb"><img src="assets/clinical-llm.jpg" alt="" loading="lazy"></div>
       <div class="tb">
         <span class="kicker">LLM Service Backend</span>
         <h3>임상 협업 LLM 시뮬레이션 시스템</h3>
-        <p class="when">2026.06 ~ 고도화 중 · 시스템 설계 · 백엔드 개발</p>
-        <div class="kws"><span class="kw">AI 에이전트</span><span class="kw">Tool calling</span><span class="kw">장애 격리</span><span class="kw">Docker</span></div>
+        <p class="when">2026.06 ~ 고도화 중 · 시스템 설계 · 프론트엔드·백엔드</p>
+        <div class="kws"><span class="kw">AI 에이전트</span><span class="kw">Tool calling</span><span class="kw">실시간 음성</span><span class="kw">LLM 평가</span><span class="kw">Docker</span></div>
         <span class="more">자세히 보기</span>
       </div>
     </summary>
     <div class="detail">
     <p class="when">2026.06 ~ 진행 중 · 한양대학교 인공지능학과 HY-BPNE Lab · 간호대학 임상 자문진과 공동 연구 · 임상 전문가와 고도화 중, 간호사 대상 실험 준비 중</p>
-    <p>기존에 사람이 수행하던 훈련 시나리오를 LLM 시뮬레이션으로 대체하는 시스템입니다. <b>시스템 설계와 백엔드</b>를 맡았고, 지금은 임상 전문가들과 고도화하며 간호사 대상 실험을 준비하고 있습니다. 임상 연구에 쓰이는 만큼 AI가 그럴듯하지만 틀린 말을 하면 그대로 잘못된 실습이 될 수 있어, <b>엄격한 언어적·비언어적 정보 기록을 통해 임상 전문가가 검토할 수 있는 구조</b>를 만들었습니다.</p>
+    <p>간호사가 AI가 연기하는 동료와 면담을 연습하면, AI가 면담을 평가하고 코멘트를 주는 서비스입니다. <b>시스템 설계와, 시선·표정 모듈과 평가 루브릭을 제외한 프론트엔드·백엔드 전부</b>를 맡았습니다 (개발 3명 중 코드 기준 약 75%). 임상 연구에 쓰이는 만큼 AI가 그럴듯하지만 틀린 말을 하면 잘못된 실습이 되므로, 근거를 확인하고 사람이 다시 검토할 수 있는 구조로 만들었습니다.</p>
     <ul>
-      <li><b>종합 평가</b> : 대화 내용을 평가 루브릭 기준으로 채점하는 LLM-as-a-Judge 평가에 음성·시선·표정·자세 정보를 함께 분석</li>
-      <li><b>LLM 모듈 분리</b> : 대화 상대인 배우 모듈, 실습 평가자 모듈, 실습 뒤 코멘트를 주는 슈퍼바이저 모듈(교재·학습자 기록을 tool calling으로 확인)로 나눠 적용</li>
-      <li><b>AI 연동 허브</b> : 공급사와 모델이 자주 바뀌는 환경에 맞춰 처음부터 교체가 쉽게 설계. 기능별 1·2순위 모델을 설정으로 지정하고 모델별 성공률·응답 시간을 기록하며, 새 모델은 기능별 시험을 통과해야 설정에 넣음</li>
-      <li>실제 데이터를 근거로 <b>대화 상태를 제어하는 구조</b>와, 교재 근거·고정 기준표로 면담을 채점하는 평가 에이전트·검색(RAG)을 팀원과 함께 설계</li>
-      <li><b>REST API 서버를 도메인별로 모듈화</b>하고 비동기 ORM·마이그레이션으로 다중 DB 지원</li>
-      <li><b>컨테이너화</b>와 외부 연동 서버 <b>장애 격리</b>까지 구성</li>
-      <li>음성 입출력, 세션 로깅 등 서비스 인프라 구축</li>
-      <li>실습 중 <b>비언어 신호(자세·표정 keypoint, 시선 이탈)</b>를 세션 단위로 기록해, 실습 후 되돌아볼 수 있는 모니터링 화면으로 제공</li>
+      <li><b>AI 배우 (텍스트·실시간 음성)</b> : 정해진 사연과 성격을 가진 동료를 AI가 텍스트와 실시간 음성으로 연기. 브라우저 ↔ 서버 ↔ 공급사(OpenAI Realtime·Gemini Live)를 WebSocket으로 중계하고, 사용자가 AI의 말 중간에 끼어드는 경우를 처리. 음성 모델이 '(한숨)'은 소리로 내지만 '(눈물 글썽임)'은 글자 그대로 읽는 문제를 찾아, 음성 모드에서는 감정을 목소리 톤으로만 표현하도록 지시문을 분리</li>
+      <li><b>에이전트의 툴 사용</b> : 실습 뒤 코멘트를 쓰는 에이전트가 교재 검색, 면담 단계 기준, 학습자 지난 기록, 인용 확인의 4개 도구를 호출. 도구는 읽기 전용·세션 범위로 서버가 고정하고, 조사는 최대 4회·도구 8개·40초, 전체 120초를 넘기면 템플릿 코멘트로 대체. OpenAI와 Gemini의 도구 형식 차이는 서버에서 변환</li>
+      <li><b>평가</b> : 고정 기준표로 9단계 면담을 채점하는 LLM-as-a-Judge 평가 에이전트, 모델이 인용한 근거를 서버가 원문과 다시 대조. 교재 검색(RAG)은 팀원과 함께 설계</li>
+      <li><b>모델 운영</b> : 기능(대화·평가·음성 인식·음성 합성 등)마다 1·2순위 모델을 관리 화면에서 지정하고, 키 오류·크레딧 소진이 감지되면 그 공급사를 30분 멈추고 다음 모델로 전환. 모델별 성공률·응답 시간을 기록하고, 새 모델은 기능별 검증 시험(받아쓰기 일치율 92% 등)을 통과해야 사용</li>
+      <li><b>연구자 검토 화면</b> : 대화 기록과 평가 근거, 시선 이탈·자세·표정 기록을 세션 단위로 함께 다시 보는 화면</li>
+      <li><b>서비스 구조</b> : FastAPI 도메인별 API 라우터 21개, PostgreSQL 테이블 32개와 Alembic 마이그레이션, Docker, 테스트를 통과해야 배포되는 GitLab CI</li>
     </ul>
     <figure class="fig" style="max-width:640px">
       <img src="assets/clinical-llm.jpg" alt="임상 협업 LLM 시뮬레이션 시스템의 이론학습 화면" loading="lazy">
       <figcaption><b>서비스 화면 (이론학습)</b> : 모듈별 레슨·퀴즈 진행률을 관리하고, 실습학습(LLM 대화 시뮬레이션)과 학습 기록으로 이어지는 구조. 화면 뒤의 API 서버와 DB를 설계·구현</figcaption>
+    </figure>
+<div class="figrow wide">
+      <figure class="fig">
+        <img src="assets/yana-ai-chain.jpg" alt="기능별 1·2순위 모델 설정 화면" loading="lazy">
+        <figcaption><b>기능별 모델 설정</b> : 대화·요약·면담 평가 등 기능마다 1·2순위 모델을 고르면 코드 수정 없이 적용</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="assets/yana-ai-models.jpg" alt="모델 목록과 검증 상태 화면" loading="lazy">
+        <figcaption><b>모델 검증</b> : 모델별 상태(검증됨·미검증)와 [검증하기]. 기능별 시험을 통과한 모델만 선택 가능</figcaption>
+      </figure>
+    </div>
+    <figure class="fig">
+      <img src="assets/yana-debrief-mode.jpg" alt="실습 뒤 코멘트 방식 설정 화면" loading="lazy">
+      <figcaption><b>코멘트 방식 단계 전환</b> : 끄기 → 템플릿 → AI 코멘트 → AI + 근거 확인(도구 호출)을 운영 중에 전환</figcaption>
     </figure>
     <div class="figrow wide">
       <figure class="fig">
@@ -318,11 +330,11 @@
     <div class="tags">
       <span class="tag">LLM 애플리케이션</span><span class="tag">AI 에이전트</span><span class="tag">Tool calling</span><span class="tag">RAG</span><span class="tag">백엔드 개발</span>
       <span class="tag">REST API 설계</span><span class="tag">DB 마이그레이션</span><span class="tag">Docker</span>
-      <span class="tag">STT / TTS</span><span class="tag">운영</span>
+      <span class="tag">STT / TTS</span><span class="tag">실시간 음성 · WebSocket</span><span class="tag">LLM 평가</span><span class="tag">운영</span>
     </div>
     </div>
   </details>
-  <details data-tech="Kotlin|Android|Wear OS|Jetpack Compose|Samsung Health Sensor SDK|센서 데이터 수집|시계열·신호 분석" class="tile" data-cat="app device health">
+  <details id="watch-app" data-tech="Kotlin|Android|Wear OS|Jetpack Compose|Samsung Health Sensor SDK|센서 데이터 수집|시계열·신호 분석" class="tile" data-cat="app device health">
     <summary>
       <div class="thumb"><img src="assets/watch-app.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -358,7 +370,7 @@
     </div>
     </div>
   </details>
-  <details data-tech="Java|Kotlin|Python|Android|scikit-learn|SHAP|시계열·신호 분석|온디바이스 추론|실험 설계·통계 검증" class="tile" data-cat="ai app health">
+  <details id="thesis" data-tech="Java|Kotlin|Python|Android|scikit-learn|SHAP|시계열·신호 분석|온디바이스 추론|실험 설계·통계 검증" class="tile" data-cat="ai app health">
     <summary>
       <div class="thumb"><img src="assets/android-app.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -395,7 +407,7 @@
     </div>
     </div>
   </details>
-  <details data-tech="AI Agent" class="tile" data-cat="ai health design">
+  <details id="chain" data-tech="AI Agent" class="tile" data-cat="ai health design">
     <summary>
       <div class="thumb"><img src="assets/arpah-kickoff.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -426,7 +438,7 @@
     </div>
     </div>
   </details>
-  <details data-tech="시계열·신호 분석|LLM 애플리케이션|센서 데이터 수집" class="tile" data-cat="ai health device design">
+  <details id="glim-aac" data-tech="시계열·신호 분석|LLM 애플리케이션|센서 데이터 수집" class="tile" data-cat="ai health device design">
     <summary>
       <div class="thumb photo-pitch"><img src="assets/glimaac-pitch.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -472,7 +484,7 @@
     </div>
     </div>
   </details>
-  <details data-tech="Python|PyTorch|scikit-learn|시계열·신호 분석|MQTT|Arduino|센서 데이터 수집" class="tile" data-cat="device ai">
+  <details id="breath" data-tech="Python|PyTorch|scikit-learn|시계열·신호 분석|MQTT|Arduino|센서 데이터 수집" class="tile" data-cat="device ai">
     <summary>
       <div class="thumb photo-poster"><img src="assets/breath-poster.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -511,7 +523,7 @@
     </div>
     </div>
   </details>
-  <details data-tech="Python|scikit-learn|LightGBM / XGBoost" class="tile" data-cat="ai">
+  <details id="manufacturing" data-tech="Python|scikit-learn|LightGBM / XGBoost" class="tile" data-cat="ai">
     <summary>
       <div class="thumb graph"><img src="assets/paint-profile.jpg" alt="" loading="lazy"></div>
       <div class="tb">
@@ -613,6 +625,16 @@
   q.addEventListener('input',apply);
 })();
 window.addEventListener('beforeprint',function(){document.querySelectorAll('details.tile').forEach(function(d){d.open=true;});});
+</script>
+<script>
+(function(){
+  function openHash(){
+    var id=(location.hash||'').slice(1); if(!id) return;
+    var d=document.getElementById(id);
+    if(d && d.tagName==='DETAILS'){ d.open=true; setTimeout(function(){ d.scrollIntoView({block:'start'}); },50); }
+  }
+  window.addEventListener('hashchange',openHash); openHash();
+})();
 </script>
 
 </body>
