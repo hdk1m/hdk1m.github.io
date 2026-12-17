@@ -279,6 +279,10 @@
       <li><b>Tool calling</b> : 로컬 Qwen3 8B가 문서 검색·랩미팅 순번·IRB·시간표·빈 시간 조회 중 필요한 도구를 최대 3개 선택. DB 도구는 기존 DM 명령을 그대로 호출해 같은 권한 규칙을 따르게 함 (첫 측정 10개 질문 도구 선택 10/10)</li>
       <li><b>보안 · 자원 관리</b> : 긴 질문·숨은 문자·연타 차단, 프롬프트 주입 방어, 답변 이스케이프. 볼 수 없는 채널의 자료는 채널 이름과 건수만 안내. 공용 맥미니라 LLM 동시 요청·메모리·우선순위를 제한하고 문서 분류는 밤에 몰아서 처리</li>
     </ul>
+    <figure class="fig">
+      <img src="assets/lab-kb-chat.png" alt="Slack 봇 DM에 사유서 양식을 묻자 로컬 AI가 근거 번호와 함께 답한 화면" loading="lazy">
+      <figcaption>봇 DM 질문과 답변 예시 (담당자 이름·파일명·채널명·대화 내용은 가림)</figcaption>
+    </figure>
     <div class="tags">
       <span class="tag">서버 운영</span><span class="tag">백엔드 개발</span><span class="tag">DB 마이그레이션</span><span class="tag">CI/CD</span><span class="tag">Docker</span><span class="tag">무중단 전환</span>
       <span class="tag">로컬 LLM (Ollama · Qwen3)</span><span class="tag">RAG</span><span class="tag">pgvector</span><span class="tag">RDF · OWL · SPARQL</span><span class="tag">Tool calling</span><span class="tag">권한 기반 검색</span><span class="tag">AI 코딩 도구 활용</span>
