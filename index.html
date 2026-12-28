@@ -33,7 +33,7 @@
   .id{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px}
   h1{font-size:2.5rem;line-height:1.2;letter-spacing:-.03em}
   .mail{font-weight:600;font-size:1.0625rem}
-  .facts{display:grid;grid-template-columns:1fr 1.45fr .9fr;gap:14px;margin-top:22px}
+  .facts{display:grid;grid-template-columns:1fr 1.45fr;gap:14px;margin-top:22px}
   .fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px 18px}
   .fact h2{font-size:1.125rem;line-height:1.4;color:var(--accent);margin-bottom:6px}
   .fact li{line-height:1.75}
@@ -110,7 +110,7 @@
   @media print{
     @page{margin:12mm} :root{--card:#fff} body{font-size:9.5pt}
     .bar #q,.btn,.tagbar,.tb svg{display:none!important} .wrap{padding:0;max-width:none} header{padding-block:0 5mm}
-    .facts{grid-template-columns:1fr 1.45fr .9fr} .fact{padding:3mm} .fact h2{font-size:11pt}
+    .facts{grid-template-columns:1fr 1.45fr} .fact{padding:3mm} .fact h2{font-size:11pt}
     .grid{display:block} .tile{margin-bottom:7mm} .tile[open]>summary{grid-template-columns:50mm 1fr;break-inside:avoid;break-after:avoid}
     .tile[open] .thumb{height:32mm} .tile[open] .tb{padding:3mm 5mm} .detail{padding:5mm}
     .cols{grid-template-columns:4fr 7fr;gap:8mm} .shots{grid-template-columns:repeat(3,1fr)}
@@ -124,7 +124,6 @@
   <div class="facts">
     <section class="fact"><h2>경력 4년 2개월</h2><ul><li><b>㈜아이티메이트 기술연구소 대리</b></li><li>공공기관 ERP 백엔드 개발</li><li>2020.08 ~ 2024.10</li></ul></section>
     <section class="fact"><h2>학력</h2><ul><li><b>한양대학교 인공지능학과 석사 (2027.02 졸업 예정)</b></li><li>한국방송통신대학교 첨단공학부 AI전공 학사 (2025.02)</li><li>서울시립대학교 건축공학 학사 (2018.08)</li></ul></section>
-    <section class="fact"><h2>자격 · 어학</h2><ul><li>정보처리기사</li><li>SQLD</li><li>OPIc 영어 IM1</li></ul></section>
   </div>
 </header>
 <main class="wrap">
@@ -255,7 +254,7 @@
 </details>
   </div>
 </section>
-<section class="sec gap"><h2>실적 · 교육</h2><ul class="rowlist"><li><b>학위논문</b><span>디지털 운동 생체지표로서의 스마트폰 터치: 저마찰 상지 피로 평가를 위한 선택적 작업 간 융합 (2027.02 석사 학위 취득 예정)</span></li><li><b>학술대회</b><span>대한의용생체공학회 2026 춘계학술대회 제1저자 포스터 발표</span></li><li><b>학술대회</b><span>2025 제19회 한국재활복지공학회 정기학술대회 제1저자 포스터 발표</span></li><li><b>챌린지</b><span>2026 연구 아이디어 기술사업화 챌린지 본선 진출 (Glim-AAC 팀)</span></li><li><b>교육</b><span>디바이스&amp;웹 콘텐츠 융합 디지털 컨버전스 양성과정, KH정보교육원 (2020.02 ~ 2020.07)</span></li></ul></section>
+<section class="sec gap"><h2>실적 · 교육</h2><ul class="rowlist"><li><b>학위논문</b><span>디지털 운동 생체지표로서의 스마트폰 터치: 저마찰 상지 피로 평가를 위한 선택적 작업 간 융합 (2027.02 석사 학위 취득 예정)</span></li><li><b>학술대회</b><span>대한의용생체공학회 2026 춘계학술대회 제1저자 포스터 발표</span></li><li><b>학술대회</b><span>2025 제19회 한국재활복지공학회 정기학술대회 제1저자 포스터 발표</span></li><li><b>챌린지</b><span>2026 연구 아이디어 기술사업화 챌린지 본선 진출 (Glim-AAC 팀)</span></li><li><b>교육</b><span>디바이스&amp;웹 콘텐츠 융합 디지털 컨버전스 양성과정, KH정보교육원 (2020.02 ~ 2020.07)</span></li><li><b>자격 · 어학</b><span>정보처리기사, SQLD, OPIc 영어 IM1</span></li></ul></section>
 <section class="sec gap contact"><h2>연락</h2>
   <p><a class="mail" data-u="hyundongkim" data-h="hanyang" data-t="ac.kr" href="#"></a><noscript>hyundongkim (앳) hanyang 점 ac 점 kr</noscript></p>
   <p>연구·프로젝트의 상세 내용, 코드, 실험 자료는 <b>요청해 주시면 개별적으로 안내</b>드립니다.</p>
